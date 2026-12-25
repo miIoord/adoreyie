@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700">
+<defs>
+ <pattern id="night" width="76" height="76" patternUnits="userSpaceOnUse">
+ <path fill="none" stroke="#ffebc6" stroke-width="1.35" opacity=".72" d="M-1 37L38-1 77 37 38 77Z"/>
+ <path fill="#ffedcd" d="M38 18Q38 37 52 38Q38 39 38 58Q38 39 24 38Q38 37 38 18"/>
+ <path fill="#ffceaf" d="M16 13Q16 16 21 17Q16 17 16 21Q16 17 12 17Q16 16 16 13M60 55Q60 59 65 60Q60 60 60 65Q60 60 55 60Q60 59 60 55"/>
+ <g fill="#ffebc6"><circle r="3"/><circle cx="76" r="3"/><circle cy="76" r="3"/><circle cx="76" cy="76" r="3"/></g>
+ </pattern>
+ <path id="sun" d="M250 209V243M250 457V491M250 213L257 228L250 242L243 228Z" fill="none" stroke="#ffda9f" stroke-width="2"/>
+ <g id="ray"><use href="#sun"/><use href="#sun" transform="rotate(15 250 350)"/><use href="#sun" transform="rotate(30 250 350)"/><use href="#sun" transform="rotate(45 250 350)"/></g>
+</defs>
+<rect width="500" height="700" fill="#fff0d6"/>
+<rect x="13" y="13" width="474" height="674" fill="#b03e46" rx="13"/>
+<rect x="20" y="20" width="460" height="660" rx="10" fill="none" stroke="#ffeace" stroke-width="3"/>
+<rect x="28" y="28" width="444" height="644" rx="7" fill="url(#night)" stroke="#ffeace"/>
+<circle cx="250" cy="350" r="149" fill="#ae3442" stroke="#ffedcd" stroke-width="3"/>
+<use href="#ray"/><use href="#ray" transform="rotate(60 250 350)"/><use href="#ray" transform="rotate(120 250 350)"/>
+<circle cx="250" cy="350" r="101" fill="#fff0d6" stroke="#ffdd99" stroke-width="4"/>
+<circle cx="250" cy="350" r="93" fill="none" stroke="#ba4345" stroke-width="1.5" stroke-dasharray="2 6"/>
+<path fill="#b93a40" d="M250 416C244 392 151 346 201 306Q227 287 250 320Q273 287 299 306C349 346 256 392 250 416"/>
+<path fill="#ffdbab" d="M250 327Q251 349 267 350Q251 351 250 373Q249 351 233 350Q249 349 250 327"/>
+</svg>
