@@ -368,3 +368,11 @@ h1,h2{font:italic clamp(4.5rem,7.9vw,8.3rem)/1.05 var(--display);color:var(--cre
   .sign{grid-column:2;grid-row:3;align-self:center;font-size:2rem}
   body:is([data-page="letter"],[data-page="thanks"]) .moon{opacity:0}
 }
+
+.photo .caption {
+  display: none;
+}
+
+.stack {
+  aspect-ratio: 300 / 391;
+}
