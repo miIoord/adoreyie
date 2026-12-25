@@ -3,9 +3,9 @@
 // Keep the quotes. Use 3:4 portrait photos, ideally 1080 x 1440 px.
 // You can change the captions and the crop position here, too.
 const PHOTO_ASSETS = [
-  { id: "01.png", caption: "our little world", position: "50% 50%" },
-  { id: "02.png", caption: "even from here", position: "50% 50%" },
-  { id: "03.png", caption: "one more game", position: "50% 50%" }
+  { id: "01.png", caption: "", position: "50% 50%" },
+  { id: "02.png", caption: "", position: "50% 50%" },
+  { id: "03.png", caption: "", position: "50% 50%" }
 ];
 
 // Optional: a tightly cropped transparent Canva PNG in assets, e.g. "dear-yie.png".
