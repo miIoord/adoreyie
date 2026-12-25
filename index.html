@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102350">
+  <meta name="description" content="A little something for yie, under the same sky.">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>@adoreyie</title>
+  <link rel="icon" type="image/svg+xml" href="./art/icon.svg">
+  <link rel="preload" as="image" href="./art/card.webp">
+  <link rel="preload" as="font" href="./fonts/caveat.woff" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body data-page="cover">
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="spark" viewBox="0 0 30 40">
+        <path fill="currentColor" d="M15 0C16 15 18 18 30 20C18 22 16 25 15 40C14 25 12 22 0 20C12 18 14 15 15 0Z"/>
+      </symbol>
+      <symbol id="love" viewBox="0 0 48 44">
+        <path d="M25 39C21 32 2 22 4 11C5 2 18 2 24 16C32-1 46 3 44 15C42 25 29 32 25 39Z" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="star" viewBox="0 0 64 64">
+        <path d="M32 5Q34 5 40 22Q59 22 60 25Q61 27 46 39Q52 57 50 58Q48 60 32 49Q16 60 14 58Q12 57 18 39Q3 28 4 25Q5 22 24 22Q30 5 32 5Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="landscape" aria-hidden="true">
+    <picture>
+      <source media="(max-aspect-ratio: 85/100)" srcset="./art/dusk-mobile.webp">
+      <img src="./art/dusk.webp" class="sky" alt="" fetchpriority="high">
+    </picture>
+    <div class="veil"></div>
+    <svg class="moon" viewBox="0 0 114 114">
+      <defs>
+        <linearGradient id="glow" x1="1" y1="0" x2=".2" y2="1">
+          <stop stop-color="#fffdeb"/><stop offset=".7" stop-color="#fff4c6"/><stop offset="1" stop-color="#ffd894"/>
+        </linearGradient>
+      </defs>
+      <path fill="url(#glow)" d="M60 7A49 49 0 1 0 102 79A43.4 43.4 0 0 1 60 7Z"/>
+      <g fill="#fff3bd"><path d="M86 17Q86 31 97 32Q86 33 86 46Q85 33 75 32Q85 31 86 17Z"/><circle cx="68" cy="45" r="1.6"/></g>
+    </svg>
+    <div id="fireflies"></div>
+  </div>
+  <header class="masthead">
+    <span class="wordmark">
+      <svg viewBox="0 0 50 47" aria-hidden="true">
+        <path d="M2 36C12 25 25 18 36 18M4 43C11 36 23 26 36 19" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"/>
+        <path fill="currentColor" d="M34 1Q35 17 49 18Q35 18 34 34Q32 19 19 18Q33 17 34 1ZM16 5Q16 11 21 11Q16 12 16 18Q15 12 10 11Q15 11 16 5ZM24 31Q24 37 29 37Q24 37 24 44Q23 37 18 37Q23 37 24 31Z"/>
+      </svg>
+      under the same sky
+    </span>
+    <div class="controls">
+      <button id="back" class="round" aria-label="Go back" title="Go back" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5L7.5 12L14.5 19"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="scene" id="cover" aria-label="A card for yie">
+      <div class="cover-wrap">
+        <button class="draw-card" id="flip" aria-label="Flip the card for yie">
+          <span class="float">
+            <span class="turn">
+              <span class="face front"><img src="./art/card.webp" alt="For you. Two bunnies sharing a little bouquet on the ace of hearts." fetchpriority="high" draggable="false"></span>
+              <span class="face reverse"><img src="./art/back.svg" alt="" draggable="false"></span>
+            </span>
+          </span>
+        </button>
+        <div class="flourish left" aria-hidden="true"><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg></div>
+        <div class="flourish right" aria-hidden="true"><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg></div>
+        <button class="prompt" type="button" tabindex="-1" aria-label="Flip the card">
+          <span>tap to flip</span>
+          <svg viewBox="0 0 86 55"><path d="M3 47C26 54 56 51 56 34C56 15 30 23 41 34C53 47 80 28 76 5M67 16Q74 9 76 4Q80 11 84 14"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <section class="scene" id="hello" aria-labelledby="greeting" hidden>
+      <div class="intro">
+        <div class="photos">
+          <button id="photos" class="stack" aria-label="Show next photo">
+            <!-- Change the three image IDs and captions in script.js. -->
+            <span class="photo paper" data-position="0">
+              <img alt="Two bunnies looking at the stars by a lake" draggable="false">
+              <span class="caption"><span></span> <svg aria-hidden="true"><use href="#love"/></svg></span>
+            </span>
+            <span class="photo paper" data-position="1" aria-hidden="true">
+              <img alt="Two bunnies sharing an umbrella in the rain" draggable="false">
+              <span class="caption"><span></span> <svg aria-hidden="true"><use href="#love"/></svg></span>
+            </span>
+            <span class="photo paper" data-position="2" aria-hidden="true">
+              <img alt="A picnic for two under the blossoms" draggable="false">
+              <span class="caption"><span></span> <svg aria-hidden="true"><use href="#love"/></svg></span>
+            </span>
+          </button>
+          <div class="phototip"><span class="dots" aria-hidden="true"><i class="current"></i><i></i><i></i></span>tap the photo</div>
+          <span class="sr-only" role="status" id="photo-status"></span>
+        </div>
+        <div class="greeting">
+          <h1 id="greeting" tabindex="-1">Dear yie,</h1>
+          <p>Two guys in different countries, and somehow we ended up in the same Roblox server.</p>
+          <p>Now I catch myself thinking,<br>“I can’t wait to tell yie about this.”</p>
+          <button class="action" data-show="notes"><svg class="shine" aria-hidden="true"><use href="#spark"/></svg>Find the notes</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="notes" aria-labelledby="notes-title" hidden>
+      <div class="constellation">
+        <h2 id="notes-title" tabindex="-1">Pick a star</h2>
+        <div class="stars" role="group" aria-label="Notes for different days">
+          <svg class="thread" viewBox="0 0 300 50" preserveAspectRatio="none" aria-hidden="true"><path d="M50 39Q100 40 150 10Q195 39 250 39" /></svg>
+          <button class="choice" aria-pressed="true" aria-controls="hard"><svg aria-hidden="true"><use href="#star"/></svg>Hard days</button>
+          <button class="choice" aria-pressed="false" aria-controls="happy"><svg aria-hidden="true"><use href="#star"/></svg>Good days</button>
+          <button class="choice" aria-pressed="false" aria-controls="quiet"><svg aria-hidden="true"><use href="#star"/></svg>Quiet days</button>
+        </div>
+        <div class="note paper" aria-live="polite" aria-atomic="true">
+          <article id="hard">
+            <span class="bunny phone" aria-hidden="true"></span>
+            <p>Send me ten messages in a row. Complain about the same thing twice. If you’re too sad to type, call me. It’s okay if all you do is cry.</p>
+          </article>
+          <article id="happy" hidden>
+            <span class="bunny headphones" aria-hidden="true"></span>
+            <p>Send me a voice note while you’re still laughing. I’ll play it twice. Once for the story, once just to hear you happy.</p>
+          </article>
+          <article id="quiet" hidden>
+            <span class="bunny sleepy" aria-hidden="true"></span>
+            <p>We can find a quiet spot in Roblox and let our avatars sit there while we do our own thing. I like being with you that way, too.</p>
+          </article>
+        </div>
+        <button class="action" data-show="thanks">
+          <svg class="envelope" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="M3 6L12 13L21 6"/></svg>Read my letter
+        </button>
+      </div>
+    </section>
+
+    <section class="scene" id="thanks" aria-labelledby="thanks-title" hidden>
+      <div class="letter-wrap">
+        <article class="letter paper gratitude">
+          <h2 id="thanks-title" tabindex="-1">Thank you, yie.</h2>
+          <svg aria-hidden="true" class="letter-heart" viewBox="0 0 56 50"><use href="#love" width="44" height="42"/><use href="#love" width="20" height="18" x="34" y="25"/></svg>
+          <p>You’re so kind to me. Even when I can’t quite explain what’s going on in my head, you take the time to try to understand.</p>
+          <p>Sometimes I mention wanting something just once, and there you are, trying to find a way to make it happen.</p>
+          <p>Thank you for making time for me, for helping me out with money, and for all the love you’ve shown me.</p>
+          <p>I notice it all, yie. Every bit of it means more to me than I know how to say.</p>
+        </article>
+        <button class="action" data-show="letter">Keep reading</button>
+      </div>
+    </section>
+
+    <section class="scene" id="letter" aria-labelledby="letter-title" hidden>
+      <div class="letter-wrap">
+        <article class="letter paper">
+          <h2 id="letter-title" tabindex="-1">yie,</h2>
+          <svg aria-hidden="true" class="letter-heart" viewBox="0 0 56 50"><use href="#love" width="44" height="42"/><use href="#love" width="20" height="18" x="34" y="25"/></svg>
+          <p>Go after the things you want.<br>I never want to be the reason<br>you hold back.<br>My messages can wait.</p>
+          <p>I love you just as you are.<br>On the days you feel like yourself<br>and the days you don’t.<br>That part doesn’t change.</p>
+          <p>And if you ever need a place<br>to come home to, open our chat.<br>Just start with “you awake?”</p>
+          <div class="sign">love, me <svg aria-hidden="true"><use href="#love"/></svg></div>
+        </article>
+        <button class="action" data-show="postscript">One last thing</button>
+      </div>
+    </section>
+
+    <section class="scene" id="postscript" aria-labelledby="ps-title" hidden>
+      <div class="ending">
+        <article class="last paper">
+          <span class="bunny pair" aria-hidden="true"></span>
+          <h2 id="ps-title" tabindex="-1">P.S.</h2>
+          <p>If I’m asleep, send it anyway.<br>I’d love to wake up to your story.</p>
+        </article>
+        <button id="replay" class="action" data-show="cover">
+          <svg viewBox="0 0 24 24" class="again" aria-hidden="true"><path d="M4.5 8.2a8.5 8.5 0 1 1-.8 6M4 3.5V9h5.5"/></svg>Read again
+        </button>
+      </div>
+    </section>
+  </main>
+  <noscript>Please turn on JavaScript to flip your card.</noscript>
+</body>
+</html>
